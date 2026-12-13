@@ -1,0 +1,17 @@
+{
+  "subUnit_land_mechanizedInfantry_name": "Механізована рота",
+  "subUnit_land_supportInfantry_name": "Рота вогневої підтримки",
+  "subUnit_land_atInfantry_name": "Протитанкова рота",
+  "subUnit_land_aaInfantry_name": "Зенітна рота",
+  "subUnit_land_mortarInfantry_name": "Мінометна рота",
+  "subUnit_land_spaag_name": "Рота СЗУ",
+  "subUnit_land_tanks_name": "Танкова рота",
+  "subUnit_land_recon_name": "Розвідувальна рота",
+  "subUnit_land_artillery_name": "Артилерійська рота",
+  "subUnit_land_mlrs_name": "Рота РСЗВ",
+  "subUnit_land_airCavalry_name": "Рота аеромобільної кавалерії",
+  "subUnit_land_uavRecon_name": "Рота БпЛА",
+  "subUnit_land_ew_name": "Рота РЕБ",
+  "subUnit_land_spmortar_name": "Рота самохідних мінометів",
+  "subUnit_land_combatDrones_name": "Рота бойових дронів"
+}

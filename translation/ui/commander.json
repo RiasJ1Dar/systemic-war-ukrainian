@@ -1,0 +1,12 @@
+{
+  "GS_UI_commander_commandLimit_label": "Ліміт командування",
+  "GS_UI_commander_commandLimit_baseValue_label": "Базове значення",
+  "GS_UI_commander_commandLimit_leadershipBonusValue_label": "Лідерство",
+  "866dab19-b4b3-40a6-ab9d-037f701ab2f3": "Вибір командира",
+  "adaa492e-715d-4712-acdf-8ce6298356c5": "Тактичні навички командира",
+  "e2e1c0a2-7fb3-4392-91e9-fcfa6dad130d": "Лідерські якості командира",
+  "06a7fb3a-bff2-451b-9d1c-aed251bcb08f": "Логістичні навички командира",
+  "46738ef1-0509-4577-83f6-2ce1ca10c8d4": "Додати командира",
+  "4649ae94-d41a-4468-9602-581cf7739916": "Сформувати\\nдивізію",
+  "commander_assigncd": "Призначити командира"
+}

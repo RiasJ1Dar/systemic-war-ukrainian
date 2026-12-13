@@ -1,0 +1,16 @@
+{
+  "buildingsPanel_header": "Фільтри прибутковості",
+  "buildingsPanel_regionToBuild": "Оберіть регіон для нової будівлі",
+  "buildingsPanel_filters_dynamic": "Динамічний",
+  "buildingsPanel_filters_fixed": "Фіксований",
+  "buildingsPanel_filters_top": "Найкращі",
+  "buildingsPanel_filters_top5": "Топ-5",
+  "buildingsPanel_filters_top3": "Топ-3",
+  "buildingsPanel_filters_bot3": "Останні 3",
+  "buildingsPanel_filters_bot5": "Останні 5",
+  "buildingsPanel_filters_veryHigh": "Дуже висока",
+  "buildingsPanel_filters_high": "Висока",
+  "buildingsPanel_filters_medium": "Середня",
+  "buildingsPanel_filters_low": "Низька",
+  "buildingsPanel_filters_veryLow": "Дуже низька"
+}

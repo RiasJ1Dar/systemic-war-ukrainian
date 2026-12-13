@@ -1,0 +1,12 @@
+{
+  "ui_rtsGameEndScreen_defenceOf": "Оборона: <0>",
+  "ui_rtsGameEndScreen_offenceOn": "Наступ: <0>",
+  "ui_rtsGameEndScreen_victory": "Перемога",
+  "ui_rtsGameEndScreen_defeat": "Поразка",
+  "ui_rtsGameEndScreen_draw": "Нічия",
+  "ui_rtsGameEndScreen_unitLoses": "Втрати підрозділів",
+  "ui_rtsGameEndScreen_suppliesSpent": "Витрачено припасів",
+  "ui_rtsGameEndScreen_intelSpent": "Витрачено розвідки",
+  "ui_rtsGameEndScreen_braniewoVictory": "Ця перемога має велике значення для нашої оборони. Утримання Бранева змусить ворожі сили перегрупуватися. Це не дасть ворогові посилити наступ на Сувальський коридор, а потім рушити на Варшаву.",
+  "ui_rtsGameEndScreen_braniewoDefeat": "Ця невдача має серйозні наслідки для нашої оборони. Втрата Бранева означає, що нашим силам доведеться перегрупуватися. Це дасть ворогові змогу посилити наступ на Сувальський коридор, а потім рушити на Варшаву."
+}

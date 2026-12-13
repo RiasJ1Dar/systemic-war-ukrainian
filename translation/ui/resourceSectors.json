@@ -1,0 +1,15 @@
+{
+  "52219fc6-11e3-4ebe-bf37-6cf3f5810aa4": "Харчовий сектор",
+  "9977813a-71de-466e-902e-b2a26553e602": "Сектор споживчих товарів",
+  "d5b833e9-e51a-4289-b46c-bd1d78495b66": "Сектор важкої промисловості",
+  "9c734fac-0138-489f-ba35-35f056327bd8": "Сектор послуг",
+  "484b2544-91ad-4f08-855c-fb6ac66a23ad": "Високотехнологічний сектор",
+  "0d18ed17-ad85-4ee6-9dd0-f7b548e9ffb0": "Енергетичний сектор",
+  "56e7dcc6-f8b0-4632-bad2-3e195b80758e": "Військовий сектор",
+  "locKey_sectors_food_short": "Харчі",
+  "locKey_sectors_energy_short": "Енергетика",
+  "locKey_sectors_heavy_short": "Важка промисловість",
+  "locKey_sectors_consumer_short": "Споживчі товари",
+  "locKey_sectors_hitech_short": "Хай-тек",
+  "locKey_sectors_services_short": "Послуги"
+}

@@ -1,0 +1,12 @@
+{
+  "armyType_generic_land_armored": "Бронетанкові війська",
+  "armyType_generic_artillery": "Артилерія",
+  "armyType_generic_artillery_antiAir": "Зенітна артилерія",
+  "armyType_generic_artillery_rocket": "Реактивна артилерія",
+  "armyType_generic_infantry": "Піхота",
+  "armyType_generic_infantry_mechanized": "Механізована піхота",
+  "armyType_generic_recon": "Розвідка",
+  "armyType_generic_airAssault": "Десантно-штурмові війська",
+  "armyType_generic_supplyBase": "База постачання",
+  "armyType_generic_supplyRegiment": "Полк постачання"
+}

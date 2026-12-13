@@ -1,0 +1,20 @@
+{
+  "panel_sectorsEconomy_Header": "ВВП за секторами",
+  "panel_civilianProduction_sectorRules": "Особливі правила сектора",
+  "panel_civilianProduction_domesticConsumption": "Внутрішнє споживання",
+  "panel_civilianProduction_export": "Експорт",
+  "panel_civilianProduction_import": "Імпорт",
+  "panel_civilianProduction_exportX": "Експорт (X)",
+  "panel_civilianProduction_importZ": "Імпорт (Z)",
+  "panel_civilianProduction_supply": "Пропозиція",
+  "panel_civilianProduction_demand": "Попит",
+  "panel_civilianProduction_price": "Ціна",
+  "panel_civilianProduction_gdp": "ВВП",
+  "panel_civilianProduction_total": "ВВП",
+  "2f0a8559-5205-41d8-bd87-95e461140198": "Військові бази",
+  "c0becdf5-14b2-4715-a120-902d3645aa68": "Логістичний сектор",
+  "1b5ab658-85c8-455d-a853-107621a3eb9a": "Паливний сектор",
+  "da6f047f-3a73-4ecb-adf3-2b432677d28b": "Енергетичний сектор",
+  "b2a5552a-623e-4a85-8b3e-8319cbf35000": "Військова економіка",
+  "a0c3671d-e5b2-48c2-a274-661b44a9eb42": "Цивільна економіка"
+}

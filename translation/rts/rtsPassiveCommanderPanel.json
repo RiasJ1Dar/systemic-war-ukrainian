@@ -1,0 +1,9 @@
+{
+  "rtsPassiveCommander_pointsAllocation": "Розподіл припасів і розвідки",
+  "rtsPassiveCommander_groupPriority": "Задайте пріоритет для категорії підрозділів",
+  "rtsPassiveCommander_sectorsPriority": "Пріоритет секторів",
+  "rtsPassiveCommander_activeUnits_title": "Активні підрозділи",
+  "general_low": "Низький",
+  "general_medium": "Середній",
+  "general_high": "Високий"
+}

@@ -1,0 +1,11 @@
+{
+  "GS_UI_militaryProduction_annualCost": "Вартість у PLN (за рік)",
+  "GS_UI_militaryProduction_quantity": "Кількість",
+  "GS_UI_militaryProduction_queue": "Черга виробництва",
+  "GS_UI_militaryProduction_assignedMic": "Призначена ПВП",
+  "GS_UI_militaryProduction_micCapacity": "Задіяна потужність військової промисловості:",
+  "GS_UI_militaryProduction_baseMicCost": "Базова вартість ПВП",
+  "GS_UI_militaryProduction_totalExpenses": "Вплив на річний бюджет:",
+  "key_tooltip_mic_micInUse": "Кожен рівень будівлі <style=boldTooltipText>військової промисловості</style> дає\nодне очко <style=boldTooltipText>потужності військової промисловості</style> (ПВП).",
+  "GS_UI_militaryProduction_totalCostPerUnit": "Загальна вартість одиниці:"
+}

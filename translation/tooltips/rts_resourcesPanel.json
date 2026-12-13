@@ -1,0 +1,8 @@
+{
+  "492e56f3-d136-474d-bee7-98f8264edc2c": "<align=\"center\"><size=68><style=\"bold\"><#00AE88>{rtsCountry.intelPoints.points}</style></color>/{rtsCountry.intelPoints.truckCost}</align></size>",
+  "82a3e30a-9d33-4d25-b1e5-e9723828036c": "Розвідка",
+  "397f9d4a-00d7-4499-a088-238c00c2787a": "Ви отримуєте {rtsCountry.intelPoints.incomeSum} очок кожні 75 секунд.",
+  "beece779-b5ff-40cd-a2a5-59801aed3f9c": "Ви отримуєте <color=#AE6FEE>+{yieldSum} очок розвідки</color> кожні {stepMax} с.",
+  "56c6ae41-d767-4ab9-ad41-6237d450186d": "Додаткові очки нараховуються за виявлення\nворожих підрозділів, особливо розвідки, артилерії\nта зон розгортання.",
+  "ad187454-8f2b-45f9-bb48-10bdf9873a35": "Ви отримуєте <color=#F9D453>+{yieldSum} кредитів</color> кожні {stepMax} с:\n <color=#F9D453>{yieldBase}</color> — базові кредити\n <color=#F9D453>{yieldSectors}</color> — за контрольовані сектори <color=#454B48>(10 за сектор)</color>"
+}

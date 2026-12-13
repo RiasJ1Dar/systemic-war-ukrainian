@@ -1,0 +1,22 @@
+{
+  "9d733b89-3a9f-42e9-8a0a-ace795456d85": "Ресурси",
+  "f0e2cd1c-0388-4d52-b81e-b21d36b58af0": "Озброєння",
+  "economyPanel_usdExchangeRate": "USD",
+  "economyPanel_gdp": "ВВП",
+  "economyPanel_goldExchangeRate": "Золото",
+  "economyPanel_grossDomesticProduct": "Валовий внутрішній продукт",
+  "economyPanel_balanceOfPayments": "Платіжний баланс",
+  "economyPanel_investmentsSavings": "Інвестиції - заощадження",
+  "economyPanel_exchangeRate": "Обмінний курс",
+  "economyPanel_nbpData": "Дані центрального банку",
+  "economyPanel_nbpReserves": "Валютні резерви",
+  "economyPanel_availableStateFunds": "Доступні кошти держбюджету",
+  "economyPanel_nationalDebt": "Державний борг",
+  "economyPanel_nbpSupplyValue": "<0><sprite index=4 tint>",
+  "economyPanel_nbpMoneyValue": "#csGreen#<0>#!<sprite index=4 tint> USD",
+  "economyPanel_nbpGoldValue": "<0> <color=AC9132>т</color>",
+  "economyPanel_budgetFundsValue": "<0><sprite index=4 tint>",
+  "economyPanel_nationalDebtValue": "<0><sprite index=4 tint>",
+  "economyPanel_amendmentPlnValue": "<0> <sprite index=4 tint> PLN",
+  "economyPanel_investmentsComparison": "<color=BFDE32>наші <0></color><color=838935><sprite index=4 tint> USD</color> проти #csLightBlue#іноземних <1>#!<color=2A799C><sprite index=4 tint> PLN</color>"
+}
